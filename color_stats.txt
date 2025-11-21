@@ -1,0 +1,9 @@
+Jugador: Jose
+  Morado: 2
+
+Jugador: Juan
+  Rosa: 1
+
+Jugador: Pepe
+  Morado: 1
+

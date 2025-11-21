@@ -1,0 +1,4 @@
+Nombre: Jose, Puntaje: 22, Color: Morado
+Nombre: Jose, Puntaje: 22, Color: Morado
+Nombre: Pepe, Puntaje: 0, Color: Morado
+Nombre: Juan, Puntaje: 0, Color: Rosa
